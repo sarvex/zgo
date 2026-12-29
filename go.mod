@@ -1,6 +1,6 @@
 module github.com/hexops/zgo
 
-go 1.19
+go 1.22
 
 require (
 	github.com/BurntSushi/toml v1.2.1
@@ -9,7 +9,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/dsnet/compress v0.0.1 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
 	github.com/klauspost/compress v1.15.15 // indirect

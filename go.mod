@@ -1,6 +1,6 @@
 module github.com/hexops/zgo
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v1.2.1
@@ -18,5 +18,5 @@ require (
 	github.com/pierrec/lz4/v4 v4.1.17 // indirect
 	github.com/therootcompany/xz v1.0.1 // indirect
 	github.com/ulikunitz/xz v0.5.11 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
